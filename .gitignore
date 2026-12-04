@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+lean/*.olean
+lean/*.ilean
+paper/*.log
+paper/*.aux
+paper/*.out
+paper/alphabeta_v2.pdf
+paper/figures/*.png
